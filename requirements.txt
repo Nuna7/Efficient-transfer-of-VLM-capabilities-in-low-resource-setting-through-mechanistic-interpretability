@@ -1,0 +1,30 @@
+# Core ML
+torch>=2.1.0
+transformers>=4.40.0
+bitsandbytes>=0.43.0
+accelerate>=0.28.0
+sentencepiece
+tokenizers
+
+# Vision
+Pillow>=9.0.0
+
+# Datasets
+datasets>=2.18.0
+huggingface-hub>=0.22.0
+
+# Evaluation
+pycocoevalcap     # CIDEr for XM3600
+scikit-learn      # probes (LogReg, StratifiedKFold)
+
+# NLP utilities (LJN content-word extraction)
+spacy>=3.7.0
+# After install: python -m spacy download en_core_web_sm
+
+# Plotting
+matplotlib>=3.7.0
+numpy>=1.24.0
+tqdm
+
+# Optional: flash-attention for faster training
+# flash-attn>=2.5.0   # install separately; requires CUDA toolkit

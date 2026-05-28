@@ -1,0 +1,27 @@
+# output directories to ignore
+./outputs/
+
+# file to ignore 
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# weights   
+*.h5
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.tar.gz
+*.zip
+*.tar
+
+# cache and checkpoints
+__pycache__/
+*.cache
+
+
+
